@@ -1,0 +1,328 @@
+{
+ "slug": "005_printer_ink",
+ "brand": "THE DOLLAR X-RAY",
+ "voice": "am_michael",
+ "speed": 1.16,
+ "scenes": [
+  {
+   "lines": [
+    "Your printer was cheap on purpose."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Your printer was cheap [red:on purpose]",
+     "size": 96,
+     "maxw": 900,
+     "y": 520,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "🖨️",
+     "size": 300,
+     "y": 1030,
+     "anim": "none"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "In 2024, HP's CEO said it out loud.",
+    "They lose money on the printer, and make it back on the ink."
+   ],
+   "els": [
+    {
+     "t": "tag",
+     "text": "HP CEO, 2024",
+     "c": "slate",
+     "y": 440
+    },
+    {
+     "t": "text",
+     "text": "Lose money on [red:the printer]",
+     "size": 84,
+     "maxw": 900,
+     "y": 720,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Make it back on [green:the ink]",
+     "size": 84,
+     "maxw": 900,
+     "y": 1000,
+     "at": [
+      1,
+      1.4
+     ]
+    },
+    {
+     "t": "emoji",
+     "e": "💧",
+     "size": 150,
+     "y": 1260,
+     "at": [
+      1,
+      1.6
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Look at HP's printing business this year.",
+    "Sixteen and a half billion in sales.",
+    "Ink and toner? Ten point eight billion.",
+    "Home printers themselves? Just one point one."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "HP printing, fiscal 2026",
+     "size": 54,
+     "w": "semi",
+     "c": "gray",
+     "y": 400
+    },
+    {
+     "t": "bar",
+     "label": "All printing sales",
+     "value": "$16.5B",
+     "frac": 1.0,
+     "c": "slate",
+     "y": 600,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "bar",
+     "label": "Ink & toner",
+     "value": "$10.8B",
+     "frac": 0.65,
+     "c": "green",
+     "y": 840,
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "t": "bar",
+     "label": "Home printers",
+     "value": "$1.1B",
+     "frac": 0.07,
+     "c": "red",
+     "y": 1080,
+     "at": [
+      3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "That's about two thirds of the money, from refills."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Share from refills:",
+     "size": 60,
+     "w": "semi",
+     "c": "gray",
+     "y": 480
+    },
+    {
+     "t": "counter",
+     "from": 0,
+     "to": 65,
+     "fmt": "~{:.0f}%",
+     "size": 240,
+     "c": "green",
+     "y": 720
+    },
+    {
+     "t": "emoji",
+     "e": "🔁",
+     "size": 150,
+     "y": 1060,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Now the wild part.",
+    "HP's PCs sold forty four billion. Almost three times more than printing.",
+    "But printing made more profit. Three point one billion, versus one point nine."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Now the [yellow:wild part]",
+     "size": 80,
+     "y": 400
+    },
+    {
+     "t": "text",
+     "text": "PC sales: [gray:$44.0B]  Printing: [gray:$16.5B]",
+     "size": 52,
+     "w": "semi",
+     "maxw": 960,
+     "y": 580,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Profit:",
+     "size": 56,
+     "w": "semi",
+     "c": "gray",
+     "y": 780,
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "t": "bar",
+     "label": "PCs",
+     "value": "$1.9B",
+     "frac": 0.61,
+     "c": "red",
+     "y": 920,
+     "at": [
+      2,
+      2.2
+     ]
+    },
+    {
+     "t": "bar",
+     "label": "Printing",
+     "value": "$3.1B",
+     "frac": 1.0,
+     "c": "green",
+     "y": 1160,
+     "at": [
+      2,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "That's why some printers reject off-brand cartridges.",
+    "And why HP keeps pushing ink subscriptions."
+   ],
+   "els": [
+    {
+     "t": "emoji",
+     "e": "🚫",
+     "size": 170,
+     "y": 460,
+     "anim": "pop",
+     "sfx": "pop"
+    },
+    {
+     "t": "text",
+     "text": "Off-brand cartridges? [red:Rejected.]",
+     "size": 76,
+     "maxw": 900,
+     "y": 720
+    },
+    {
+     "t": "text",
+     "text": "Ink subscriptions? [yellow:Pushed hard.]",
+     "size": 76,
+     "maxw": 900,
+     "y": 1040,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "The printer isn't the product.",
+    "It's the vending machine for the ink."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "The printer isn't [gray:the product.]",
+     "size": 84,
+     "maxw": 900,
+     "y": 620
+    },
+    {
+     "t": "text",
+     "text": "It's the vending machine [green:for the ink.]",
+     "size": 84,
+     "maxw": 900,
+     "y": 1000,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Next: how airlines make billions selling miles to banks.",
+    "Follow so you don't miss it."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "NEXT",
+     "size": 48,
+     "w": "xbold",
+     "c": "gray",
+     "y": 540
+    },
+    {
+     "t": "text",
+     "text": "Airlines make billions [green:selling miles]",
+     "size": 90,
+     "maxw": 900,
+     "y": 790,
+     "at": 0.2
+    },
+    {
+     "t": "emoji",
+     "e": "✈️",
+     "size": 170,
+     "y": 1090,
+     "at": 0.6
+    },
+    {
+     "t": "text",
+     "text": "Follow so you don't miss it.",
+     "size": 56,
+     "w": "semi",
+     "c": "green",
+     "y": 1290,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "Cheap printer. Expensive ink. That's the whole plan. 🖨️\n\nIn fiscal 2026, ink and toner brought HP about $10.8B of its $16.5B in printing sales, and printing earned more profit than PCs did.\n\nDo you buy brand-name ink or off-brand? 👇\n\nSources: HP Inc. fiscal 2026 results (Nov 2026); HP CEO Enrique Lores on CNBC (Jan 2024).\n\n#thedollarxray #printerink #businessmodel #moneyfacts #howbusinessworks"
+}

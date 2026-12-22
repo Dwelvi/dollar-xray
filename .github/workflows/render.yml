@@ -1,0 +1,99 @@
+name: Render reels
+
+on:
+  push:
+    branches: [main]
+    paths: ["specs/**.json"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get the published site (gh-pages)
+        run: |
+          git fetch origin gh-pages || true
+          mkdir -p site/videos
+          if git rev-parse --verify origin/gh-pages >/dev/null 2>&1; then
+            git --work-tree=site checkout origin/gh-pages -- . || true
+            git reset -q
+          fi
+          ls -la site/videos || true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q kokoro-onnx soundfile scipy opencv-python-headless pillow numpy
+
+      - name: Cache voice model
+        uses: actions/cache@v4
+        with:
+          path: ~/.reelkit
+          key: kokoro-v1.0
+
+      - name: Download voice model
+        run: python3 render/reelkit.py setup
+
+      - name: Render any spec without a video
+        run: |
+          set -e
+          TODAY=$(TZ=America/Denver date +%F)
+          for spec in specs/*.json; do
+            [ -e "$spec" ] || continue
+            d=$(basename "$spec" .json)
+            # only dates today or later, and only if not rendered yet (or spec changed)
+            if [[ "$d" < "$TODAY" ]]; then continue; fi
+            h=$(sha256sum "$spec" | cut -c1-16)
+            if [ -f "site/videos/$d.mp4" ] && [ -f "site/videos/$d.hash" ] && [ "$(cat site/videos/$d.hash)" = "$h" ]; then
+              echo "skip $d (already rendered)"; continue
+            fi
+            mkdir -p work
+            cp "$spec" "work/$d.json"
+            python3 - "$d" <<'EOF'
+          import json, sys
+          d = sys.argv[1]
+          p = f"work/{d}.json"
+          s = json.load(open(p))
+          s["slug"] = d
+          json.dump(s, open(p, "w"))
+          EOF
+            python3 render/reelkit.py render "work/$d.json"
+            cp "work/$d.mp4" "site/videos/$d.mp4"
+            cp "work/${d}_cover.png" "site/videos/$d.png" || true
+            echo "$h" > "site/videos/$d.hash"
+            echo "rendered $d"
+          done
+          # keep only the last 10 days of videos so the site stays small
+          CUT=$(TZ=America/Denver date -d '10 days ago' +%F)
+          for f in site/videos/*; do
+            b=$(basename "$f"); dd=${b%%.*}
+            if [[ "$dd" < "$CUT" ]]; then rm -f "$f"; fi
+          done
+          echo "<!doctype html><title>The Dollar X-Ray</title><p>Render host for @thedollarxray.</p>" > site/index.html
+          touch site/.nojekyll
+
+      - name: Publish to GitHub Pages (gh-pages branch, single commit)
+        run: |
+          cd site
+          git init -q
+          git checkout -q -b gh-pages
+          git config user.name "dollar-xray-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Publish videos $(date -u +%FT%TZ)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
