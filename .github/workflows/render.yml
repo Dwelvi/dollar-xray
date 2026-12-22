@@ -6,12 +6,12 @@ on:
     paths: ["specs/**.json"]
   workflow_dispatch: {}
   schedule:
-    # Mountain time is UTC-7: about 5:50, 6:20, 7:20, 9:20 and 10:20 AM
+    # UTC times. Mountain standard time (UTC-7): about 5:50, 6:20, 6:50, 7:20 and 8:00 AM, before the 9:30 post
     - cron: "50 12 * * *"
     - cron: "20 13 * * *"
+    - cron: "50 13 * * *"
     - cron: "20 14 * * *"
-    - cron: "20 16 * * *"
-    - cron: "20 17 * * *"
+    - cron: "0 15 * * *"
 
 permissions:
   contents: write
