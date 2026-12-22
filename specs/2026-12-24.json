@@ -1,0 +1,385 @@
+{
+ "slug": "006_airline_miles",
+ "brand": "THE DOLLAR X-RAY",
+ "voice": "am_michael",
+ "speed": 1.18,
+ "scenes": [
+  {
+   "lines": [
+    "A credit card company paid Delta more than Delta made in profit."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "A credit card company paid Delta more than Delta [red:made in profit.]",
+     "size": 84,
+     "maxw": 920,
+     "y": 560,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "✈️",
+     "size": 220,
+     "x": -150,
+     "y": 1040,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "💳",
+     "size": 220,
+     "x": 170,
+     "y": 1040,
+     "anim": "none"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "In 2025, American Express paid Delta eight point two billion.",
+    "Delta's pre-tax profit? Six point two."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Paid to Delta by American Express, 2025",
+     "size": 52,
+     "w": "semi",
+     "c": "gray",
+     "maxw": 860,
+     "y": 440
+    },
+    {
+     "t": "counter",
+     "from": 0,
+     "to": 8.2,
+     "fmt": "${:.1f}B",
+     "size": 230,
+     "c": "green",
+     "y": 680,
+     "at": 0.3
+    },
+    {
+     "t": "text",
+     "text": "Delta's pre-tax profit:",
+     "size": 60,
+     "w": "xbold",
+     "y": 1010,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "$6.2B",
+     "size": 150,
+     "c": "gray",
+     "y": 1200,
+     "at": [
+      1,
+      0.8
+     ],
+     "anim": "pop",
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "So what's Amex paying for?",
+    "Most think airlines make money flying you.",
+    "That's half the story."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "So what is Amex [yellow:paying for?]",
+     "size": 84,
+     "y": 520
+    },
+    {
+     "t": "text",
+     "text": "[gray:Most people think:] airlines make money flying you.",
+     "size": 62,
+     "w": "xbold",
+     "maxw": 860,
+     "y": 860,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "That's half the story.",
+     "size": 76,
+     "c": "red",
+     "y": 1200,
+     "at": [
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "You swipe a Delta Amex card.",
+    "You earn SkyMiles.",
+    "And Amex buys those miles from Delta."
+   ],
+   "els": [
+    {
+     "t": "emoji",
+     "e": "💳",
+     "size": 170,
+     "y": 450
+    },
+    {
+     "t": "text",
+     "text": "You swipe a Delta Amex card",
+     "size": 60,
+     "w": "xbold",
+     "y": 620,
+     "at": 0.3
+    },
+    {
+     "t": "arrow",
+     "y": 750,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "You earn SkyMiles",
+     "size": 60,
+     "w": "xbold",
+     "y": 870,
+     "at": [
+      1,
+      0.2
+     ]
+    },
+    {
+     "t": "arrow",
+     "y": 990,
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "t": "emoji",
+     "e": "🏦",
+     "size": 160,
+     "y": 1140,
+     "at": [
+      2,
+      0.2
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Amex [green:buys those miles] from Delta",
+     "size": 62,
+     "y": 1330,
+     "at": [
+      2,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Side by side, it's not close.",
+    "And Delta expects ten billion a year from Amex within a few years."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Delta, 2025",
+     "size": 54,
+     "w": "semi",
+     "c": "gray",
+     "y": 420
+    },
+    {
+     "t": "bar",
+     "label": "Paid by American Express",
+     "value": "$8.2B",
+     "frac": 1.0,
+     "c": "green",
+     "y": 610,
+     "at": 0.3
+    },
+    {
+     "t": "bar",
+     "label": "Delta pre-tax profit",
+     "value": "$6.2B",
+     "frac": 0.756,
+     "c": "slate",
+     "y": 850,
+     "at": 1.0
+    },
+    {
+     "t": "text",
+     "text": "Delta's target: [green:$10B] a year from Amex",
+     "size": 70,
+     "maxw": 900,
+     "y": 1180,
+     "at": [
+      1,
+      0
+     ],
+     "sfx": "ding"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "In 2020, United borrowed six point eight billion against its miles program.",
+    "Not its planes. Its miles.",
+    "It valued that program at twenty-one point nine billion."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "United Airlines, 2020",
+     "size": 54,
+     "w": "semi",
+     "c": "gray",
+     "y": 420
+    },
+    {
+     "t": "text",
+     "text": "Borrowed [yellow:$6.8B]",
+     "size": 96,
+     "y": 600,
+     "at": [
+      0,
+      0.2
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Collateral: not planes. Its [green:miles program.]",
+     "size": 64,
+     "w": "xbold",
+     "maxw": 880,
+     "y": 860,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Program valued at:",
+     "size": 54,
+     "w": "semi",
+     "c": "gray",
+     "y": 1100,
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "t": "counter",
+     "from": 0,
+     "to": 21.9,
+     "fmt": "${:.1f}B",
+     "size": 200,
+     "c": "green",
+     "y": 1300,
+     "at": [
+      2,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Airlines don't just sell seats.",
+    "They sell miles to your card company."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Airlines don't just sell [gray:seats.]",
+     "size": 84,
+     "y": 620
+    },
+    {
+     "t": "text",
+     "text": "They sell [green:miles] to your card company.",
+     "size": 84,
+     "y": 1000,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Next: why McDonald's is really a real estate company.",
+    "Follow so you don't miss it."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "NEXT",
+     "size": 48,
+     "w": "xbold",
+     "c": "gray",
+     "y": 540
+    },
+    {
+     "t": "text",
+     "text": "Why McDonald's is really a [green:real estate] company",
+     "size": 88,
+     "maxw": 900,
+     "y": 800,
+     "at": 0.2
+    },
+    {
+     "t": "emoji",
+     "e": "🍔",
+     "size": 170,
+     "x": -110,
+     "y": 1110,
+     "at": 0.6
+    },
+    {
+     "t": "emoji",
+     "e": "🏠",
+     "size": 170,
+     "x": 110,
+     "y": 1110,
+     "at": 0.8
+    },
+    {
+     "t": "text",
+     "text": "Follow so you don't miss it.",
+     "size": 56,
+     "w": "semi",
+     "c": "green",
+     "y": 1300,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "Who's really paying for your airline miles? ✈️💳\n\nIn 2025, American Express paid Delta $8.2B. Delta's pre-tax profit was $6.2B.\n\nDo you carry an airline credit card? 👇\n\nSources: Delta Air Lines full-year 2025 results (Jan 2026) and 2025 Form 10-K; United Airlines Form 8-K (June 2020) and Q4/full-year 2020 results (Jan 2021).\n\n#thedollarxray #delta #airlinemiles #creditcards #businessmodel"
+}

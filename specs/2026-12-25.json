@@ -1,0 +1,391 @@
+{
+ "slug": "007_mcdonalds_real_estate",
+ "brand": "THE DOLLAR X-RAY",
+ "voice": "am_michael",
+ "speed": 1.18,
+ "scenes": [
+  {
+   "lines": [
+    "McDonald's makes more from rent than from selling food."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "McDonald's makes more from [red:rent] than from selling food.",
+     "size": 88,
+     "maxw": 920,
+     "y": 560,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "🍔",
+     "size": 220,
+     "x": -150,
+     "y": 1040,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "🏠",
+     "size": 220,
+     "x": 170,
+     "y": 1040,
+     "anim": "none"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "In 2025, its own restaurants sold nine point seven billion.",
+    "Rent from franchisees? Ten point four billion."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Sales at McDonald's own restaurants, 2025",
+     "size": 52,
+     "w": "semi",
+     "c": "gray",
+     "maxw": 860,
+     "y": 440
+    },
+    {
+     "t": "text",
+     "text": "$9.7B",
+     "size": 150,
+     "c": "gray",
+     "y": 620,
+     "at": 0.3,
+     "anim": "pop"
+    },
+    {
+     "t": "text",
+     "text": "Rent from franchisees:",
+     "size": 60,
+     "w": "xbold",
+     "y": 920,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "counter",
+     "from": 0,
+     "to": 10.4,
+     "fmt": "${:.1f}B",
+     "size": 230,
+     "c": "green",
+     "y": 1170,
+     "at": [
+      1,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "About ninety-five percent of its restaurants are franchised.",
+    "Most think they just pay a cut of sales.",
+    "That's half the story."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "[green:~95%] of 45,356 restaurants are franchised",
+     "size": 72,
+     "maxw": 900,
+     "y": 500
+    },
+    {
+     "t": "text",
+     "text": "[gray:Most people think:] they just pay a cut of sales.",
+     "size": 62,
+     "w": "xbold",
+     "maxw": 860,
+     "y": 860,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "That's half the story.",
+     "size": 76,
+     "c": "red",
+     "y": 1200,
+     "at": [
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "In its main markets, McDonald's owns or leases the land and building.",
+    "The franchisee runs it.",
+    "And pays rent, on top of royalties."
+   ],
+   "els": [
+    {
+     "t": "emoji",
+     "e": "🏠",
+     "size": 160,
+     "y": 440
+    },
+    {
+     "t": "text",
+     "text": "In its main markets, McDonald's owns or leases [green:the land + building]",
+     "size": 54,
+     "w": "xbold",
+     "maxw": 900,
+     "y": 630,
+     "at": 0.4
+    },
+    {
+     "t": "arrow",
+     "y": 770,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Franchisee runs the restaurant",
+     "size": 60,
+     "w": "xbold",
+     "y": 890,
+     "at": [
+      1,
+      0.2
+     ]
+    },
+    {
+     "t": "arrow",
+     "y": 1010,
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "t": "emoji",
+     "e": "💵",
+     "size": 150,
+     "y": 1150,
+     "at": [
+      2,
+      0.2
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Pays [green:rent] + royalties",
+     "size": 66,
+     "y": 1330,
+     "at": [
+      2,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Royalties: six billion. Rent: ten point four.",
+    "That's about sixty-three percent of franchise revenue."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Paid by franchisees, 2025",
+     "size": 54,
+     "w": "semi",
+     "c": "gray",
+     "y": 420
+    },
+    {
+     "t": "bar",
+     "label": "Royalties",
+     "value": "$6.0B",
+     "frac": 0.576,
+     "c": "slate",
+     "y": 610,
+     "at": [
+      0,
+      0
+     ]
+    },
+    {
+     "t": "bar",
+     "label": "Rent",
+     "value": "$10.4B",
+     "frac": 1.0,
+     "c": "green",
+     "y": 850,
+     "at": [
+      0,
+      1.4
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Rent = [green:~63%] of franchise revenue",
+     "size": 72,
+     "maxw": 900,
+     "y": 1180,
+     "at": [
+      1,
+      0
+     ],
+     "sfx": "ding"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "In its main markets, it owns about fifty-six percent of the land.",
+    "And franchisees are contracted to pay thirty-one point five billion in future minimum rent."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "The land is the [yellow:real prize]",
+     "size": 80,
+     "y": 420
+    },
+    {
+     "t": "text",
+     "text": "Owns [green:~56%] of the land and [green:~80%] of the buildings",
+     "size": 62,
+     "w": "xbold",
+     "maxw": 880,
+     "y": 680,
+     "at": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Consolidated markets, end of 2025",
+     "size": 40,
+     "w": "semi",
+     "c": "gray",
+     "y": 860,
+     "at": [
+      0,
+      1.2
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Future minimum rent under contract:",
+     "size": 54,
+     "w": "semi",
+     "c": "gray",
+     "y": 1060,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "counter",
+     "from": 0,
+     "to": 31.5,
+     "fmt": "${:.1f}B",
+     "size": 200,
+     "c": "green",
+     "y": 1260,
+     "at": [
+      1,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "You're not just buying a burger.",
+    "You're helping pay McDonald's rent."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "You're not just buying [gray:a burger.]",
+     "size": 84,
+     "y": 620
+    },
+    {
+     "t": "text",
+     "text": "You're helping pay [green:McDonald's rent.]",
+     "size": 84,
+     "y": 1000,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Next: the bank hiding inside Starbucks.",
+    "Follow so you don't miss it."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "NEXT",
+     "size": 48,
+     "w": "xbold",
+     "c": "gray",
+     "y": 540
+    },
+    {
+     "t": "text",
+     "text": "The [green:bank] hiding inside Starbucks",
+     "size": 92,
+     "maxw": 900,
+     "y": 800,
+     "at": 0.2
+    },
+    {
+     "t": "emoji",
+     "e": "☕",
+     "size": 170,
+     "x": -110,
+     "y": 1100,
+     "at": 0.6
+    },
+    {
+     "t": "emoji",
+     "e": "🏦",
+     "size": 170,
+     "x": 110,
+     "y": 1100,
+     "at": 0.8
+    },
+    {
+     "t": "text",
+     "text": "Follow so you don't miss it.",
+     "size": 56,
+     "w": "semi",
+     "c": "green",
+     "y": 1300,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "The Golden Arches are also a landlord. 🍔🏠\n\nIn 2025, McDonald's collected $10.4B in rent from franchisees, more than the $9.7B its own restaurants sold.\n\nDid you know McDonald's was a landlord? 👇\n\nSources: McDonald's Corporation 2025 Form 10-K (filed Feb 2026).\n\n#thedollarxray #mcdonalds #realestate #franchise #businessmodel"
+}
