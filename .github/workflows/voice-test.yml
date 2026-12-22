@@ -1,6 +1,9 @@
 name: Voice test
 on:
   workflow_dispatch: {}
+permissions:
+  contents: write
+
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -12,7 +15,10 @@ jobs:
           python-version: "3.11"
       - run: pip install -q chatterbox-tts
       - run: mkdir -p out && python3 tools/voice_test.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: voice-samples
-          path: out/
+      - name: Save samples to the voice-samples branch
+        run: |
+          cd out
+          git init -q && git checkout -q -b voice-samples
+          git config user.name "dollar-xray-bot" && git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -q -m "Voice samples"
+          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" voice-samples
