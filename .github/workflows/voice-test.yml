@@ -1,0 +1,18 @@
+name: Voice test
+on:
+  workflow_dispatch: {}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q chatterbox-tts
+      - run: mkdir -p out && python3 tools/voice_test.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-samples
+          path: out/
