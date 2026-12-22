@@ -32,7 +32,11 @@ jobs:
           SCRIPTS_URL: "https://www.dropbox.com/scl/fo/v2leu5ueay5l0jbbiqexl/AG4dEDK_NihJOAKKOtBItqY?rlkey=v53o50b4bz3wam1rzw6nb49wi&dl=1"
         run: |
           mkdir -p incoming specs
-          if curl -fsSL "$SCRIPTS_URL" -o scripts.zip && unzip -o -q scripts.zip -d incoming; then
+          code=$(curl -sSL "$SCRIPTS_URL" -o scripts.zip -w "%{http_code} %{content_type} %{size_download}" || echo "curl-failed")
+          echo "Dropbox download: $code"
+          unzip -o -q scripts.zip -d incoming || echo "unzip exit $? (Dropbox zips often warn; continuing)"
+          ls -la incoming || true
+          if ls incoming/*.json >/dev/null 2>&1; then
             changed=0
             for f in incoming/*.json; do
               [ -e "$f" ] || continue
