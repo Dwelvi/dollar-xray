@@ -230,7 +230,10 @@ def tts(spec):
     import soundfile as sf
     from kokoro_onnx import Kokoro
     k = Kokoro(os.path.join(MODEL_DIR, "kokoro-v1.0.onnx"), os.path.join(MODEL_DIR, "voices-v1.0.bin"))
-    voice, speed = spec.get("voice", "am_michael"), spec.get("speed", 1.1)
+    # Brand voice (chosen by Devon, Dec 22 2026): 60% am_michael + 40% am_puck, polished.
+    # Set "voice_override" in a spec only to test another Kokoro voice.
+    voice = spec.get("voice_override") or (0.6 * k.get_voice_style("am_michael") + 0.4 * k.get_voice_style("am_puck"))
+    speed = min(float(spec.get("speed", 1.12)), 1.14)
     timing, audio = [], []
     for sc in spec["scenes"]:
         t, starts, parts = LEAD, [], [np.zeros(int(LEAD * SR), np.float32)]
@@ -245,8 +248,24 @@ def tts(spec):
         a = np.concatenate(parts); n = int(round(dur * SR))
         audio.append(np.pad(a, (0, max(0, n - len(a))))[:n])
         timing.append({"dur": dur, "starts": starts})
-    v = np.concatenate(audio)
+    v = polish(np.concatenate(audio))
     return v / (np.abs(v).max() + 1e-6) * 0.89, timing
+
+VOICE_FILTER = ("highpass=f=80,equalizer=f=200:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=1.2:g=3,"
+                "acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=3,aecho=0.8:0.85:22:0.08")
+
+def polish(v):
+    """Studio-style EQ, compression and a touch of room on the voice (same length out)."""
+    import soundfile as sf, tempfile
+    d = tempfile.mkdtemp()
+    a, b = os.path.join(d, "in.wav"), os.path.join(d, "out.wav")
+    sf.write(a, v.astype(np.float32), SR)
+    r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", a, "-af", VOICE_FILTER, "-ar", str(SR), "-ac", "1", b])
+    if r.returncode != 0:
+        return v
+    w, _ = sf.read(b, dtype="float32")
+    if w.ndim > 1: w = w.mean(axis=1)
+    return np.pad(w, (0, max(0, len(v) - len(w))))[:len(v)]
 
 def music_bed(N, seed):
     from scipy.signal import lfilter

@@ -3,7 +3,7 @@ name: Render reels
 on:
   push:
     branches: [main]
-    paths: ["specs/**.json"]
+    paths: ["specs/**.json", "render/**"]
   workflow_dispatch: {}
   schedule:
     # UTC times. Mountain standard time (UTC-7): about 5:50, 6:20, 6:50, 7:20 and 8:00 AM, before the 9:30 post
@@ -95,7 +95,7 @@ jobs:
             d=$(basename "$spec" .json)
             # only dates today or later, and only if not rendered yet (or spec changed)
             if [[ "$d" < "$TODAY" ]]; then continue; fi
-            h=$(sha256sum "$spec" | cut -c1-16)
+            h=$(cat "$spec" render/reelkit.py | sha256sum | cut -c1-16)
             if [ -f "site/videos/$d.mp4" ] && [ -f "site/videos/$d.hash" ] && [ "$(cat site/videos/$d.hash)" = "$h" ]; then
               echo "skip $d (already rendered)"; continue
             fi
