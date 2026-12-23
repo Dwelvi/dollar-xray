@@ -1,0 +1,406 @@
+{
+ "slug": "008_starbucks_gift_cards",
+ "brand": "THE DOLLAR X-RAY",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "lines": [
+    "Starbucks isn't a bank. So why is it holding one point six eight billion dollars?"
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Starbucks isn't a bank. So why is it holding [green:$1.68 billion]?",
+     "size": 88,
+     "maxw": 920,
+     "y": 560,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "☕",
+     "size": 220,
+     "x": -150,
+     "y": 1050,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "🏦",
+     "size": 220,
+     "x": 170,
+     "y": 1050,
+     "anim": "none"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "That's customer money.",
+    "Gift card and app balances, plus Rewards Stars nobody's used yet."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "It's [yellow:customer money.]",
+     "size": 84,
+     "y": 460
+    },
+    {
+     "t": "emoji",
+     "e": "💳",
+     "size": 150,
+     "x": -220,
+     "y": 760,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "emoji",
+     "e": "📱",
+     "size": 150,
+     "y": 760,
+     "at": [
+      1,
+      0.5
+     ]
+    },
+    {
+     "t": "emoji",
+     "e": "⭐",
+     "size": 150,
+     "x": 220,
+     "y": 760,
+     "at": [
+      1,
+      1.0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Card + app balances and unused Stars",
+     "size": 62,
+     "w": "xbold",
+     "maxw": 880,
+     "y": 1010,
+     "at": [
+      1,
+      0.3
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Starbucks Form 10-K, end of fiscal 2026",
+     "size": 40,
+     "w": "semi",
+     "c": "gray",
+     "y": 1200,
+     "at": [
+      1,
+      1.6
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Most people think a gift card is just a gift.",
+    "That's half the story."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "[gray:Most people think:] a gift card is just a gift.",
+     "size": 66,
+     "w": "xbold",
+     "maxw": 880,
+     "y": 640
+    },
+    {
+     "t": "emoji",
+     "e": "🎁",
+     "size": 170,
+     "y": 860,
+     "at": 0.8
+    },
+    {
+     "t": "text",
+     "text": "That's half the story.",
+     "size": 80,
+     "c": "red",
+     "y": 1060,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Here's the thing. You load the card.",
+    "Starbucks gets your cash right away.",
+    "But it only counts as a sale when you buy."
+   ],
+   "els": [
+    {
+     "t": "emoji",
+     "e": "💳",
+     "size": 150,
+     "y": 430
+    },
+    {
+     "t": "text",
+     "text": "You load the card",
+     "size": 60,
+     "w": "xbold",
+     "y": 600,
+     "at": 0.6
+    },
+    {
+     "t": "arrow",
+     "y": 720,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Starbucks gets [green:the cash]",
+     "size": 64,
+     "y": 840,
+     "at": [
+      1,
+      0.2
+     ]
+    },
+    {
+     "t": "arrow",
+     "y": 960,
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "t": "emoji",
+     "e": "☕",
+     "size": 150,
+     "y": 1100,
+     "at": [
+      2,
+      0.2
+     ]
+    },
+    {
+     "t": "text",
+     "text": "It's a [yellow:sale] only when you buy",
+     "size": 60,
+     "w": "xbold",
+     "y": 1290,
+     "at": [
+      2,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "In one year, customers loaded or earned fifteen point one billion.",
+    "The cash keeps rolling in ahead of the coffee."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Starbucks, fiscal 2026",
+     "size": 54,
+     "w": "semi",
+     "c": "gray",
+     "y": 420
+    },
+    {
+     "t": "bar",
+     "label": "Loaded or earned in a year",
+     "value": "$15.1B",
+     "frac": 1.0,
+     "c": "green",
+     "y": 620,
+     "at": [
+      0,
+      0.8
+     ]
+    },
+    {
+     "t": "bar",
+     "label": "Still unspent at year end",
+     "value": "$1.68B",
+     "frac": 0.111,
+     "c": "slate",
+     "y": 860,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Cash comes in [green:before] the coffee.",
+     "size": 74,
+     "maxw": 900,
+     "y": 1180,
+     "at": [
+      1,
+      0.8
+     ],
+     "sfx": "ding"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "But some of it never gets spent.",
+    "In the U.S., the cards don't expire.",
+    "So Starbucks estimates what won't be used, and counts it as revenue.",
+    "In fiscal twenty twenty-six? Two hundred twenty-two million dollars."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Some of it [red:never] gets spent.",
+     "size": 80,
+     "y": 420
+    },
+    {
+     "t": "text",
+     "text": "U.S. cards don't expire.",
+     "size": 60,
+     "w": "xbold",
+     "y": 620,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "So it estimates the unused part and books it as revenue: [yellow:“breakage”]",
+     "size": 54,
+     "w": "xbold",
+     "maxw": 880,
+     "y": 830,
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "t": "counter",
+     "from": 0,
+     "to": 222,
+     "fmt": "${:,.0f}M",
+     "size": 220,
+     "c": "green",
+     "y": 1130,
+     "at": [
+      3,
+      0.4
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Breakage revenue, fiscal 2026",
+     "size": 44,
+     "w": "semi",
+     "c": "gray",
+     "y": 1330,
+     "at": [
+      3,
+      1.2
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "You're not just buying a gift card.",
+    "You're paying Starbucks before you order."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "You're not just buying [gray:a gift card.]",
+     "size": 84,
+     "y": 620
+    },
+    {
+     "t": "text",
+     "text": "You're paying Starbucks [green:before you order.]",
+     "size": 84,
+     "y": 1000,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Next: how Duolingo makes money from a free app.",
+    "Follow so you don't miss it."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "NEXT",
+     "size": 48,
+     "w": "xbold",
+     "c": "gray",
+     "y": 540
+    },
+    {
+     "t": "text",
+     "text": "How Duolingo makes money from a [green:free] app",
+     "size": 90,
+     "maxw": 900,
+     "y": 800,
+     "at": 0.2
+    },
+    {
+     "t": "emoji",
+     "e": "🦉",
+     "size": 170,
+     "x": -110,
+     "y": 1100,
+     "at": 0.6
+    },
+    {
+     "t": "emoji",
+     "e": "📱",
+     "size": 170,
+     "x": 110,
+     "y": 1100,
+     "at": 0.8
+    },
+    {
+     "t": "text",
+     "text": "Follow so you don't miss it.",
+     "size": 56,
+     "w": "semi",
+     "c": "green",
+     "y": 1300,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "Starbucks isn't a bank. But it holds money like one. ☕🏦\n\nAt the end of fiscal 2026, Starbucks held $1.68B in card and Rewards balances customers hadn't used yet. Unused balances it expects never to be redeemed added $222M in revenue that year.\n\nGot a Starbucks balance sitting in your app right now? 👇\n\nSources: Starbucks Corporation Form 10-K for fiscal 2026 (filed Nov 2026) and Form 10-K for fiscal 2025 (filed Nov 2025).\n\n#thedollarxray #starbucks #giftcards #businessmodel #moneyfacts"
+}
