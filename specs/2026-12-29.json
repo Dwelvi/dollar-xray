@@ -1,0 +1,451 @@
+{
+ "slug": "009_duolingo_free_app",
+ "brand": "THE DOLLAR X-RAY",
+ "voice": "am_michael",
+ "speed": 1.18,
+ "scenes": [
+  {
+   "lines": [
+    "Never paid Duolingo a cent? Over thirteen million people do."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Never paid Duolingo a cent?",
+     "size": 90,
+     "maxw": 920,
+     "y": 520,
+     "anim": "none"
+    },
+    {
+     "t": "text",
+     "text": "Over [green:13 million] people do.",
+     "size": 90,
+     "maxw": 920,
+     "y": 800,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "🦉",
+     "size": 260,
+     "x": -160,
+     "y": 1150,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "💸",
+     "size": 260,
+     "x": 170,
+     "y": 1150,
+     "anim": "none"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Every course is free.",
+    "Yet it made three hundred nine million dollars in three months."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Every course: [green:free.]",
+     "size": 86,
+     "y": 460
+    },
+    {
+     "t": "text",
+     "text": "Revenue in 3 months:",
+     "size": 58,
+     "w": "semi",
+     "c": "gray",
+     "y": 720,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "counter",
+     "from": 0,
+     "to": 309,
+     "fmt": "${:,.0f}M",
+     "size": 230,
+     "c": "green",
+     "y": 960,
+     "at": [
+      1,
+      0.6
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Jul to Sep 2026",
+     "size": 46,
+     "w": "semi",
+     "c": "gray",
+     "y": 1180,
+     "at": [
+      1,
+      1.6
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Most people think free apps live on ads.",
+    "Not this one."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "[gray:Most people think:] free apps live on ads.",
+     "size": 70,
+     "w": "xbold",
+     "maxw": 880,
+     "y": 620
+    },
+    {
+     "t": "emoji",
+     "e": "📺",
+     "size": 170,
+     "y": 900,
+     "at": 0.9
+    },
+    {
+     "t": "text",
+     "text": "Not this one.",
+     "size": 90,
+     "c": "red",
+     "y": 1140,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Here's the thing. Free users see ads.",
+    "Pay for Super, and they're gone.",
+    "Plus perks like unlimited energy."
+   ],
+   "els": [
+    {
+     "t": "emoji",
+     "e": "📱",
+     "size": 140,
+     "y": 420
+    },
+    {
+     "t": "text",
+     "text": "Free: lessons [gray:+ ads]",
+     "size": 64,
+     "w": "xbold",
+     "y": 580,
+     "at": 0.6
+    },
+    {
+     "t": "arrow",
+     "y": 700,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "emoji",
+     "e": "👑",
+     "size": 150,
+     "y": 850,
+     "at": [
+      1,
+      0.2
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Super: [green:no ads]",
+     "size": 68,
+     "y": 1020,
+     "at": [
+      1,
+      0.6
+     ]
+    },
+    {
+     "t": "text",
+     "text": "+ perks like unlimited energy",
+     "size": 52,
+     "w": "xbold",
+     "maxw": 880,
+     "y": 1180,
+     "at": [
+      2,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Subscriptions brought in two hundred seventy million.",
+    "Ads? Just twenty point eight."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Duolingo, Jul to Sep 2026",
+     "size": 54,
+     "w": "semi",
+     "c": "gray",
+     "y": 420
+    },
+    {
+     "t": "bar",
+     "label": "Subscriptions",
+     "value": "$270.0M",
+     "frac": 1.0,
+     "c": "green",
+     "y": 640,
+     "at": [
+      0,
+      0.8
+     ]
+    },
+    {
+     "t": "bar",
+     "label": "Ads",
+     "value": "$20.8M",
+     "frac": 0.077,
+     "c": "slate",
+     "y": 880,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Subscribers pay the bills.",
+     "size": 74,
+     "maxw": 900,
+     "y": 1180,
+     "at": [
+      1,
+      1.0
+     ],
+     "sfx": "ding"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Yet only thirteen point one million pay, out of a hundred fifty-three million monthly users.",
+    "Fewer than one in ten."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Only a [yellow:sliver] pays.",
+     "size": 84,
+     "y": 440
+    },
+    {
+     "t": "text",
+     "text": "[green:13.1M] paid subscribers",
+     "size": 64,
+     "w": "xbold",
+     "y": 680,
+     "at": [
+      0,
+      0.4
+     ]
+    },
+    {
+     "t": "text",
+     "text": "[gray:153.1M] monthly users",
+     "size": 64,
+     "w": "xbold",
+     "y": 820,
+     "at": [
+      0,
+      2.6
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Fewer than [red:1 in 10]",
+     "size": 96,
+     "y": 1080,
+     "at": [
+      1,
+      0
+     ],
+     "sfx": "ding"
+    },
+    {
+     "t": "text",
+     "text": "Duolingo Q3 2026 shareholder letter",
+     "size": 40,
+     "w": "semi",
+     "c": "gray",
+     "y": 1300,
+     "at": [
+      1,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "But the original plan was wilder.",
+    "You'd learn by translating real web articles. Duolingo would sell them.",
+    "It signed CNN and BuzzFeed, then shut it down by the end of twenty thirteen."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "The [yellow:original] plan:",
+     "size": 80,
+     "y": 420
+    },
+    {
+     "t": "text",
+     "text": "You learn by translating real web articles",
+     "size": 58,
+     "w": "xbold",
+     "maxw": 860,
+     "y": 620,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "arrow",
+     "y": 760,
+     "at": [
+      1,
+      1.8
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Duolingo [green:sells the translations]",
+     "size": 62,
+     "maxw": 880,
+     "y": 880,
+     "at": [
+      1,
+      2.0
+     ]
+    },
+    {
+     "t": "emoji",
+     "e": "📰",
+     "size": 150,
+     "y": 1060,
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Clients: CNN, BuzzFeed. [red:Shut down] by end of 2013.",
+     "size": 54,
+     "w": "xbold",
+     "maxw": 860,
+     "y": 1250,
+     "at": [
+      2,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "You're not paying for the lessons.",
+    "You're paying to lose the limits."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "You're not paying for [gray:the lessons.]",
+     "size": 84,
+     "y": 620
+    },
+    {
+     "t": "text",
+     "text": "You're paying to [green:lose the limits.]",
+     "size": 84,
+     "y": 1000,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Next: why milk is at the back of the store.",
+    "Follow so you don't miss it."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "NEXT",
+     "size": 48,
+     "w": "xbold",
+     "c": "gray",
+     "y": 520
+    },
+    {
+     "t": "text",
+     "text": "Why milk is at the [yellow:back] of the grocery store",
+     "size": 88,
+     "maxw": 900,
+     "y": 780,
+     "at": 0.2
+    },
+    {
+     "t": "emoji",
+     "e": "🥛",
+     "size": 170,
+     "x": -110,
+     "y": 1090,
+     "at": 0.6
+    },
+    {
+     "t": "emoji",
+     "e": "🛒",
+     "size": 170,
+     "x": 110,
+     "y": 1090,
+     "at": 0.8
+    },
+    {
+     "t": "text",
+     "text": "Follow so you don't miss it.",
+     "size": 56,
+     "w": "semi",
+     "c": "green",
+     "y": 1300,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "Every Duolingo course is free. So who's paying? 🦉\n\nJuly to September 2026: $270.0M from subscriptions, $20.8M from ads. 13.1M paid subscribers out of 153.1M monthly users. Its original plan: sell learners' translations. It signed CNN and BuzzFeed, then shut that business down by the end of 2013.\n\nFree version or Super: which one are you on? 👇\n\nSources: Duolingo Q3 2026 shareholder letter (Nov 2026); Duolingo App Store listing (Dec 2026); TechCrunch (May 2021).\n\n#thedollarxray #duolingo #freemium #businessmodel #languagelearning"
+}
