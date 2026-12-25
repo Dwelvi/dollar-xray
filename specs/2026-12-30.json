@@ -1,0 +1,427 @@
+{
+ "slug": "010_milk_back_of_store",
+ "brand": "THE DOLLAR X-RAY",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "lines": [
+    "You only needed milk. So why is it way in the back?"
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "You only needed milk.",
+     "size": 92,
+     "maxw": 920,
+     "y": 480,
+     "anim": "none"
+    },
+    {
+     "t": "text",
+     "text": "So why is it way in the [yellow:back?]",
+     "size": 92,
+     "maxw": 920,
+     "y": 740,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "🥛",
+     "size": 280,
+     "x": -170,
+     "y": 1130,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "🛒",
+     "size": 280,
+     "x": 170,
+     "y": 1130,
+     "anim": "none"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Ninety-two percent of households buy milk in a year.",
+    "And trips with milk are huge."
+   ],
+   "els": [
+    {
+     "t": "counter",
+     "from": 0,
+     "to": 92,
+     "fmt": "{:,.0f}%",
+     "size": 240,
+     "c": "green",
+     "y": 560
+    },
+    {
+     "t": "text",
+     "text": "of U.S. households buy milk in a year",
+     "size": 58,
+     "w": "semi",
+     "c": "gray",
+     "maxw": 860,
+     "y": 800,
+     "at": [
+      0,
+      0.8
+     ]
+    },
+    {
+     "t": "text",
+     "text": "And trips with milk are [green:huge.]",
+     "size": 80,
+     "maxw": 900,
+     "y": 1150,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Average basket with milk? Eighty-eight seventy-nine.",
+    "Without milk? Forty-six twenty-three."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Average spend per trip",
+     "size": 54,
+     "w": "semi",
+     "c": "gray",
+     "y": 420
+    },
+    {
+     "t": "bar",
+     "label": "With milk",
+     "value": "$88.79",
+     "frac": 1.0,
+     "c": "green",
+     "y": 640,
+     "at": [
+      0,
+      0.6
+     ]
+    },
+    {
+     "t": "bar",
+     "label": "Without milk",
+     "value": "$46.23",
+     "frac": 0.52,
+     "c": "slate",
+     "y": 880,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Circana shopper panel, 52 weeks to May 2026",
+     "size": 40,
+     "w": "semi",
+     "c": "gray",
+     "maxw": 860,
+     "y": 1100,
+     "at": [
+      1,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "A lot of people think it's a trick to drag you past everything.",
+    "That's only half the story."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "[gray:A lot of people think:] it's a trick to drag you past everything.",
+     "size": 66,
+     "w": "xbold",
+     "maxw": 880,
+     "y": 600
+    },
+    {
+     "t": "emoji",
+     "e": "🪤",
+     "size": 170,
+     "y": 900,
+     "at": 1.0
+    },
+    {
+     "t": "text",
+     "text": "That's only half the story.",
+     "size": 80,
+     "c": "red",
+     "y": 1160,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Here's the thing. Trucks unload at the back.",
+    "That's where the big cold room is.",
+    "And milk has to stay cold the whole way."
+   ],
+   "els": [
+    {
+     "t": "emoji",
+     "e": "🚚",
+     "size": 150,
+     "y": 440
+    },
+    {
+     "t": "text",
+     "text": "Trucks unload at the [yellow:back]",
+     "size": 62,
+     "w": "xbold",
+     "y": 600,
+     "at": 0.6
+    },
+    {
+     "t": "arrow",
+     "y": 720,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "emoji",
+     "e": "🧊",
+     "size": 150,
+     "y": 860,
+     "at": [
+      1,
+      0.2
+     ]
+    },
+    {
+     "t": "text",
+     "text": "The big cold room is right there",
+     "size": 58,
+     "w": "xbold",
+     "maxw": 880,
+     "y": 1020,
+     "at": [
+      1,
+      0.6
+     ]
+    },
+    {
+     "t": "arrow",
+     "y": 1140,
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Milk must [green:stay cold] the whole way",
+     "size": 60,
+     "maxw": 880,
+     "y": 1280,
+     "at": [
+      2,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "So which is it?",
+    "NPR asked a BJ's dairy buyer in twenty fourteen. He gave both.",
+    "Keep the cold chain. And build the basket."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "So which is it?",
+     "size": 84,
+     "y": 420
+    },
+    {
+     "t": "text",
+     "text": "NPR asked a BJ's dairy buyer (2014). He gave [yellow:both:]",
+     "size": 56,
+     "w": "xbold",
+     "maxw": 860,
+     "y": 640,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "quote",
+     "text": "“We call it [green:building the basket] in the business.”",
+     "y": 930,
+     "at": [
+      2,
+      0.3
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Plus the “cold chain”: cold room to cold truck to the store",
+     "size": 44,
+     "w": "semi",
+     "c": "gray",
+     "maxw": 860,
+     "y": 1220,
+     "at": [
+      2,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "And grocers need those extra items.",
+    "Food retail profit margin in twenty twenty-five? Two point one percent."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Grocers need those [yellow:extra] items.",
+     "size": 78,
+     "maxw": 900,
+     "y": 460
+    },
+    {
+     "t": "text",
+     "text": "Food retail profit margin, 2025:",
+     "size": 56,
+     "w": "semi",
+     "c": "gray",
+     "y": 740,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "counter",
+     "from": 0,
+     "to": 2.1,
+     "fmt": "{:.1f}%",
+     "size": 240,
+     "c": "red",
+     "y": 980,
+     "at": [
+      1,
+      1.2
+     ],
+     "sfx": "ding"
+    },
+    {
+     "t": "text",
+     "text": "FMI, The Food Retailing Industry Speaks 2026",
+     "size": 40,
+     "w": "semi",
+     "c": "gray",
+     "maxw": 860,
+     "y": 1200,
+     "at": [
+      1,
+      2.0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "You're not walking to the milk.",
+    "You're walking through the store."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "You're not walking to [gray:the milk.]",
+     "size": 84,
+     "y": 620
+    },
+    {
+     "t": "text",
+     "text": "You're walking [green:through the store.]",
+     "size": 84,
+     "y": 1000,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Next: why IKEA's layout feels like a maze.",
+    "Follow so you don't miss it."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "NEXT",
+     "size": 48,
+     "w": "xbold",
+     "c": "gray",
+     "y": 520
+    },
+    {
+     "t": "text",
+     "text": "Why IKEA's layout feels like a [yellow:maze]",
+     "size": 90,
+     "maxw": 900,
+     "y": 780,
+     "at": 0.2
+    },
+    {
+     "t": "emoji",
+     "e": "🛋️",
+     "size": 170,
+     "x": -110,
+     "y": 1090,
+     "at": 0.6
+    },
+    {
+     "t": "emoji",
+     "e": "🧭",
+     "size": 170,
+     "x": 110,
+     "y": 1090,
+     "at": 0.8
+    },
+    {
+     "t": "text",
+     "text": "Follow so you don't miss it.",
+     "size": 56,
+     "w": "semi",
+     "c": "green",
+     "y": 1300,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "That milk run was never a quick trip. 🥛\n\nIn a Circana shopper panel (52 weeks to May 2026), trips with milk averaged $88.79 vs $46.23 without. Trucks unload at the back, where the cold room is. But a BJ's dairy buyer told NPR the walk also helps \"build the basket.\" Food retail profit margin in 2025: 2.1%.\n\nWhere's the milk in YOUR store? 👇\n\nSources: Circana panel data via MilkPEP on Grocery Dive (Sept 2026); NPR Morning Edition / Planet Money (Aug 2014); FMI The Food Retailing Industry Speaks 2026 (July 2026).\n\n#thedollarxray #grocerystore #retail #businessmodel #moneyfacts"
+}
