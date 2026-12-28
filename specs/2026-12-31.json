@@ -1,0 +1,311 @@
+{
+ "slug": "011_ikea_maze",
+ "brand": "THE DOLLAR X-RAY",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "lines": [
+    "Lost in IKEA again? Those winding paths are by design."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Lost in IKEA [yellow:again?]",
+     "size": 96,
+     "maxw": 920,
+     "y": 470,
+     "anim": "none"
+    },
+    {
+     "t": "text",
+     "text": "Those winding paths are [yellow:by design.]",
+     "size": 88,
+     "maxw": 920,
+     "y": 740,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "🛋️",
+     "size": 260,
+     "x": -170,
+     "y": 1130,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "🌀",
+     "size": 260,
+     "x": 170,
+     "y": 1130,
+     "anim": "none"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "IKEA's total retail sales last year? Forty-three point eight billion euros.",
+    "So why make you walk so far? IKEA explains it. In writing."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Total IKEA retail sales",
+     "size": 58,
+     "w": "semi",
+     "c": "gray",
+     "y": 440
+    },
+    {
+     "t": "counter",
+     "from": 0,
+     "to": 43.8,
+     "fmt": "€{:.1f}B",
+     "size": 230,
+     "c": "green",
+     "y": 680,
+     "at": [
+      0,
+      0.9
+     ],
+     "sfx": "ding"
+    },
+    {
+     "t": "text",
+     "text": "Fiscal year ended Aug 2026",
+     "size": 44,
+     "w": "semi",
+     "c": "gray",
+     "y": 880,
+     "at": [
+      0,
+      1.6
+     ]
+    },
+    {
+     "t": "text",
+     "text": "So why make you [yellow:walk so far?]",
+     "size": 80,
+     "maxw": 900,
+     "y": 1120,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "IKEA explains it. [red:In writing.]",
+     "size": 68,
+     "maxw": 640,
+     "y": 1360,
+     "at": [
+      1,
+      1.6
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Its help page says the stores are designed with winding paths,",
+    "that encourage you to explore, and keep shopping."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "IKEA's own help page:",
+     "size": 58,
+     "w": "xbold",
+     "c": "gray",
+     "y": 440
+    },
+    {
+     "t": "quote",
+     "text": "“winding pathways that encourage our customers to explore and [green:continue shopping.]”",
+     "y": 800,
+     "at": [
+      0,
+      0.8
+     ]
+    },
+    {
+     "t": "text",
+     "text": "IKEA Australia help page, “What is the layout of an IKEA store?”",
+     "size": 40,
+     "w": "semi",
+     "c": "gray",
+     "maxw": 860,
+     "y": 1150,
+     "at": [
+      1,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "In twenty eleven, a UCL architecture professor looked at the layout.",
+    "He told The Times it was so cunningly done, he had little doubt it was intentional."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "2011: a UCL architecture professor looked at the layout.",
+     "size": 60,
+     "w": "xbold",
+     "maxw": 880,
+     "y": 440
+    },
+    {
+     "t": "quote",
+     "text": "“It is so well done and so [red:cunningly done] that I have little doubt that it is intentional.”",
+     "y": 820,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Prof. Alan Penn to The Times, Jan 2011 (via The Local)",
+     "size": 40,
+     "w": "semi",
+     "c": "gray",
+     "maxw": 860,
+     "y": 1170,
+     "at": [
+      1,
+      1.5
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Here's the twist. There are shortcuts.",
+    "IKEA says its maps at the entrance show them."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "The twist: there are [green:shortcuts.]",
+     "size": 84,
+     "maxw": 900,
+     "y": 480
+    },
+    {
+     "t": "emoji",
+     "e": "🗺️",
+     "size": 200,
+     "y": 800,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "quote",
+     "text": "“we have maps [green:(with shortcuts)] at the entrance”",
+     "y": 1110,
+     "at": [
+      1,
+      0.5
+     ]
+    },
+    {
+     "t": "text",
+     "text": "IKEA Canada help page",
+     "size": 40,
+     "w": "semi",
+     "c": "gray",
+     "y": 1330,
+     "at": [
+      1,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "It's not a maze.",
+    "It's a catalog you walk through."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "It's not a [gray:maze.]",
+     "size": 92,
+     "y": 620
+    },
+    {
+     "t": "text",
+     "text": "It's a catalog you [green:walk through.]",
+     "size": 88,
+     "maxw": 900,
+     "y": 1000,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Next: why Amazon Prime's free shipping is really the bait.",
+    "Follow so you don't miss it."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "NEXT",
+     "size": 48,
+     "w": "xbold",
+     "c": "gray",
+     "y": 520
+    },
+    {
+     "t": "text",
+     "text": "Why Amazon Prime's free shipping is the [yellow:bait]",
+     "size": 86,
+     "maxw": 900,
+     "y": 790,
+     "at": 0.2
+    },
+    {
+     "t": "emoji",
+     "e": "📦",
+     "size": 170,
+     "x": -110,
+     "y": 1110,
+     "at": 0.6
+    },
+    {
+     "t": "emoji",
+     "e": "🎣",
+     "size": 170,
+     "x": 110,
+     "y": 1110,
+     "at": 0.8
+    },
+    {
+     "t": "text",
+     "text": "Follow so you don't miss it.",
+     "size": 56,
+     "w": "semi",
+     "c": "green",
+     "y": 1320,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "That shortcut you wish existed? IKEA puts it on the map. 🗺️\n\nIKEA's own help page says its stores are designed with \"winding pathways that encourage our customers to explore and continue shopping.\" In 2011, UCL professor Alan Penn told The Times the layout was \"so cunningly done that I have little doubt that it is intentional.\" Total IKEA retail sales, FY ended Aug 2026: €43.8B.\n\nDo you walk the whole path or take the shortcuts? 👇\n\nSources: IKEA Australia help page \"What is the layout of an IKEA store?\" and IKEA Canada \"Any tips on how to shop at IKEA?\" (read Dec 2026); Inter IKEA Group FY26 results (Nov 2026); The Local, quoting The Times (Jan 2011).\n\n#thedollarxray #ikea #retail #storedesign #businessmodel"
+}
