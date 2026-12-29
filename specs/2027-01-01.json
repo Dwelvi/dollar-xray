@@ -1,0 +1,364 @@
+{
+ "slug": "012_amazon_prime",
+ "brand": "THE DOLLAR X-RAY",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "lines": [
+    "Amazon spent a hundred and two point seven billion dollars on shipping in twenty twenty-five. So why call it free?"
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Amazon spent [red:$102.7B] on shipping in 2025.",
+     "size": 92,
+     "maxw": 920,
+     "y": 540,
+     "anim": "none"
+    },
+    {
+     "t": "text",
+     "text": "So why call it [yellow:free?]",
+     "size": 92,
+     "maxw": 920,
+     "y": 880,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "📦",
+     "size": 240,
+     "x": -160,
+     "y": 1200,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "🚚",
+     "size": 240,
+     "x": 160,
+     "y": 1200,
+     "anim": "none"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Prime fees, plus its other subscriptions, brought in forty-nine point six billion.",
+    "Not even half the shipping bill."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Amazon, full year 2025",
+     "size": 54,
+     "w": "semi",
+     "c": "gray",
+     "y": 420
+    },
+    {
+     "t": "bar",
+     "label": "Shipping costs",
+     "value": "$102.7B",
+     "frac": 1.0,
+     "c": "red",
+     "y": 620,
+     "at": 0.3
+    },
+    {
+     "t": "bar",
+     "label": "Subscription sales (incl. Prime fees)",
+     "value": "$49.6B",
+     "frac": 0.483,
+     "c": "green",
+     "y": 880,
+     "at": [
+      0,
+      1.2
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Not even [red:half] the shipping bill.",
+     "size": 78,
+     "maxw": 900,
+     "y": 1200,
+     "at": [
+      1,
+      0
+     ],
+     "sfx": "ding"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Most people think Prime is a shipping deal.",
+    "That's half the story."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "[gray:Most people think:] Prime is a shipping deal.",
+     "size": 72,
+     "w": "xbold",
+     "maxw": 880,
+     "y": 600
+    },
+    {
+     "t": "text",
+     "text": "That's [red:half] the story.",
+     "size": 84,
+     "maxw": 900,
+     "y": 1050,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Once you've paid for Prime,",
+    "every order feels prepaid.",
+    "So why shop anywhere else?"
+   ],
+   "els": [
+    {
+     "t": "emoji",
+     "e": "💳",
+     "size": 170,
+     "y": 440
+    },
+    {
+     "t": "text",
+     "text": "You pay for Prime",
+     "size": 64,
+     "w": "xbold",
+     "y": 600,
+     "at": 0.6
+    },
+    {
+     "t": "arrow",
+     "y": 730,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Every order feels [green:prepaid]",
+     "size": 64,
+     "w": "xbold",
+     "maxw": 900,
+     "y": 860,
+     "at": [
+      1,
+      0.2
+     ]
+    },
+    {
+     "t": "arrow",
+     "y": 990,
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "t": "emoji",
+     "e": "🛒",
+     "size": 170,
+     "y": 1140,
+     "at": [
+      2,
+      0.1
+     ]
+    },
+    {
+     "t": "text",
+     "text": "So why shop [yellow:anywhere else?]",
+     "size": 64,
+     "maxw": 900,
+     "y": 1340,
+     "at": [
+      2,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Research firm CIRP estimates Prime members spent eleven seventy a year at Amazon in twenty twenty-four.",
+    "Non-members? Five seventy."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "CIRP estimate, US shoppers, 2024",
+     "size": 50,
+     "w": "semi",
+     "c": "gray",
+     "maxw": 900,
+     "y": 420
+    },
+    {
+     "t": "bar",
+     "label": "Prime members, per year",
+     "value": "$1,170",
+     "frac": 1.0,
+     "c": "green",
+     "y": 630,
+     "at": [
+      0,
+      1.4
+     ]
+    },
+    {
+     "t": "bar",
+     "label": "Non-members, per year",
+     "value": "$570",
+     "frac": 0.487,
+     "c": "slate",
+     "y": 890,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "About [green:2x] the spending.",
+     "size": 84,
+     "y": 1200,
+     "at": [
+      1,
+      0.9
+     ],
+     "sfx": "ding"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "In twenty sixteen, Jeff Bezos wrote that he wanted Prime to be",
+    "such a good value, you'd be irresponsible not to be a member."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "2016: Jeff Bezos spelled out the goal.",
+     "size": 62,
+     "w": "xbold",
+     "maxw": 880,
+     "y": 430
+    },
+    {
+     "t": "quote",
+     "text": "“We want Prime to be such a good value, you’d be [green:irresponsible] not to be a member.”",
+     "y": 820,
+     "at": [
+      0,
+      1.0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Then-CEO Jeff Bezos, Amazon shareholder letter, April 2016",
+     "size": 40,
+     "w": "semi",
+     "c": "gray",
+     "maxw": 860,
+     "y": 1180,
+     "at": [
+      1,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "You're not buying shipping.",
+    "You're buying a habit."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "You're not buying [gray:shipping.]",
+     "size": 88,
+     "maxw": 920,
+     "y": 620
+    },
+    {
+     "t": "text",
+     "text": "You're buying a [green:habit.]",
+     "size": 92,
+     "maxw": 920,
+     "y": 1000,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Next: why grocery stores charge brands just to get on the shelf.",
+    "Follow so you don't miss it."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "NEXT",
+     "size": 48,
+     "w": "xbold",
+     "c": "gray",
+     "y": 520
+    },
+    {
+     "t": "text",
+     "text": "Why grocery stores charge brands just to get [yellow:on the shelf]",
+     "size": 80,
+     "maxw": 900,
+     "y": 800,
+     "at": 0.2
+    },
+    {
+     "t": "emoji",
+     "e": "🥫",
+     "size": 170,
+     "x": -110,
+     "y": 1120,
+     "at": 0.6
+    },
+    {
+     "t": "emoji",
+     "e": "💰",
+     "size": 170,
+     "x": 110,
+     "y": 1120,
+     "at": 0.8
+    },
+    {
+     "t": "text",
+     "text": "Follow so you don't miss it.",
+     "size": 56,
+     "w": "semi",
+     "c": "green",
+     "y": 1330,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "Amazon's 2025 shipping bill: $102.7B. So why call it free? 📦\n\nIts subscription sales, Prime fees included, were $49.6B that year. Research firm CIRP estimates Prime members spent $1,170 a year at Amazon in 2024, vs $570 for non-members. In 2016, Jeff Bezos wrote: \"We want Prime to be such a good value, you'd be irresponsible not to be a member.\"\n\nPrime member or not? 👇\n\nSources: Amazon 2025 Annual Report / Form 10-K (Feb 2026); CIRP, \"Amazon Prime Member Spending is Even More Important Than We Thought\" (Jan 2025); Jeff Bezos shareholder letter via CNN Money (Apr 2016).\n\n#thedollarxray #amazon #amazonprime #businessmodel #retail"
+}
