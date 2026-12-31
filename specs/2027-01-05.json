@@ -1,0 +1,404 @@
+{
+ "slug": "014_trader_joes_no_sales",
+ "brand": "THE DOLLAR X-RAY",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "scenes": [
+  {
+   "lines": [
+    "Waiting for a Trader Joe's sale? It's not coming."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Waiting for a Trader Joe's [red:sale?]",
+     "size": 94,
+     "maxw": 920,
+     "y": 520,
+     "anim": "none"
+    },
+    {
+     "t": "text",
+     "text": "It's not coming.",
+     "size": 94,
+     "c": "yellow",
+     "maxw": 920,
+     "y": 790,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "🛒",
+     "size": 240,
+     "x": -160,
+     "y": 1150,
+     "anim": "none"
+    },
+    {
+     "t": "emoji",
+     "e": "⏳",
+     "size": 240,
+     "x": 160,
+     "y": 1150,
+     "anim": "none"
+    }
+   ]
+  },
+  {
+   "lines": [
+    "No coupons. No membership cards.",
+    "Its FAQ calls sale a four-letter word."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "[red:NO] coupons.",
+     "size": 84,
+     "y": 420
+    },
+    {
+     "t": "text",
+     "text": "[red:NO] membership cards.",
+     "size": 84,
+     "y": 560,
+     "at": 0.9
+    },
+    {
+     "t": "quote",
+     "text": "“‘Sale’ is a [red:four-letter word] to us.”",
+     "y": 900,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Trader Joe's FAQ, as quoted by The Takeout (2025)",
+     "size": 40,
+     "w": "semi",
+     "c": "gray",
+     "maxw": 860,
+     "y": 1150,
+     "at": [
+      1,
+      1.2
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Most people think sales win shoppers over.",
+    "Here's the catch."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "[gray:Most people think:] sales win shoppers over.",
+     "size": 70,
+     "w": "xbold",
+     "maxw": 880,
+     "y": 560
+    },
+    {
+     "t": "emoji",
+     "e": "🏷️",
+     "size": 170,
+     "y": 860,
+     "at": 0.8
+    },
+    {
+     "t": "text",
+     "text": "Here's the [yellow:catch.]",
+     "size": 78,
+     "maxw": 900,
+     "y": 1150,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "At many grocers, brands help pay for the deals.",
+    "Trader Joe's mostly sells its own label.",
+    "So it can't lean on brands to foot the bill."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Many grocers",
+     "size": 56,
+     "w": "semi",
+     "c": "gray",
+     "y": 400
+    },
+    {
+     "t": "text",
+     "text": "Brands [green:help pay] for the deals",
+     "size": 62,
+     "w": "xbold",
+     "maxw": 900,
+     "y": 520,
+     "at": 0.3
+    },
+    {
+     "t": "emoji",
+     "e": "💸",
+     "size": 140,
+     "y": 680,
+     "at": 0.8
+    },
+    {
+     "t": "text",
+     "text": "Trader Joe's",
+     "size": 56,
+     "w": "semi",
+     "c": "gray",
+     "y": 860,
+     "at": [
+      1,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Mostly its [yellow:own label]",
+     "size": 66,
+     "w": "xbold",
+     "maxw": 900,
+     "y": 980,
+     "at": [
+      1,
+      0.3
+     ]
+    },
+    {
+     "t": "arrow",
+     "y": 1110,
+     "at": [
+      2,
+      0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Can't rely on brands to fund a sale",
+     "size": 62,
+     "c": "red",
+     "maxw": 640,
+     "y": 1260,
+     "at": [
+      2,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "As of early twenty twenty-three, over eighty percent of its products were its own label."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Trader Joe's own-label share",
+     "size": 56,
+     "w": "semi",
+     "c": "gray",
+     "y": 460
+    },
+    {
+     "t": "counter",
+     "from": 0,
+     "to": 80,
+     "fmt": "{:,.0f}%+",
+     "size": 240,
+     "c": "green",
+     "y": 720,
+     "at": 0.6
+    },
+    {
+     "t": "text",
+     "text": "of products, as of early 2023",
+     "size": 56,
+     "w": "xbold",
+     "maxw": 880,
+     "y": 950,
+     "at": 1.6
+    },
+    {
+     "t": "text",
+     "text": "via Grocery Dive (2026)",
+     "size": 40,
+     "w": "semi",
+     "c": "gray",
+     "y": 1080,
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Back in twenty-nineteen, it said it skips slotting fees too.",
+    "On its podcast: we don't expect them to pay us to put their product on the shelf."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "It said it skips [yellow:slotting fees] too.",
+     "size": 78,
+     "maxw": 900,
+     "y": 420
+    },
+    {
+     "t": "quote",
+     "text": "“We don't expect them to [green:pay us] to put their product on the shelf.”",
+     "y": 830,
+     "at": [
+      1,
+      0.6
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Tara Miller, Inside Trader Joe's podcast, Ep. 15 (2019)",
+     "size": 40,
+     "w": "semi",
+     "c": "gray",
+     "maxw": 860,
+     "y": 1180,
+     "at": [
+      1,
+      2.0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "And in twenty twenty-six, it ranked number one for supermarket customer satisfaction."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "ACSI 2026 · Supermarkets",
+     "size": 54,
+     "w": "semi",
+     "c": "gray",
+     "y": 420
+    },
+    {
+     "t": "counter",
+     "from": 0,
+     "to": 86,
+     "fmt": "{:,.0f}",
+     "size": 260,
+     "c": "green",
+     "y": 680,
+     "at": [
+      0,
+      1.8
+     ],
+     "sfx": "ding"
+    },
+    {
+     "t": "text",
+     "text": "out of 100 · [green:#1]",
+     "size": 62,
+     "w": "xbold",
+     "y": 890,
+     "at": [
+      0,
+      3.0
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Publix 84 · Industry 78",
+     "size": 56,
+     "w": "semi",
+     "c": "gray",
+     "y": 1030,
+     "at": [
+      0,
+      3.8000000000000003
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Other stores sell you deals.",
+    "Trader Joe's sells you one price."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "Other stores sell you [gray:deals.]",
+     "size": 88,
+     "maxw": 920,
+     "y": 620
+    },
+    {
+     "t": "text",
+     "text": "Trader Joe's sells you [green:one price.]",
+     "size": 92,
+     "maxw": 920,
+     "y": 1000,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "lines": [
+    "Next: Chick-fil-A's ten thousand dollar operator deal.",
+    "Follow so you don't miss it."
+   ],
+   "els": [
+    {
+     "t": "text",
+     "text": "NEXT",
+     "size": 48,
+     "w": "xbold",
+     "c": "gray",
+     "y": 520
+    },
+    {
+     "t": "text",
+     "text": "Chick-fil-A's [yellow:$10K] operator deal",
+     "size": 92,
+     "maxw": 900,
+     "y": 780,
+     "at": 0.2
+    },
+    {
+     "t": "emoji",
+     "e": "🐔",
+     "size": 170,
+     "y": 1080,
+     "at": 0.6
+    },
+    {
+     "t": "text",
+     "text": "Follow so you don't miss it.",
+     "size": 56,
+     "w": "semi",
+     "c": "green",
+     "y": 1300,
+     "at": [
+      1,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "caption": "Waiting for a Trader Joe's sale? You'll be waiting a while. 🛒\n\nTrader Joe's says it doesn't do sales, coupons or membership cards. Over 80% of its products were its own label as of early 2023, so it can't rely on brand-funded discounts. And in 2026 it ranked #1 for supermarket customer satisfaction (ACSI: 86 out of 100).\n\nWould you trade sales for one steady price? 👇\n\nSources: Trader Joe's FAQ via The Takeout (May 2025); Grocery Dive, \"If loyalty programs are so important, why doesn't Trader Joe's have one?\" (Jul 2026); Inside Trader Joe's podcast, Episode 15 transcript (2019); ACSI Retail and Consumer Shipping Study 2026 (Jan 2026).\n\n#thedollarxray #traderjoes #grocery #businessmodel #retail"
+}
